@@ -63,9 +63,8 @@ scripts/       archived R/Python analysis and figure-generation scripts
 
 This v0.1.0 release contains the archived source scripts and small, derived reporting outputs needed to audit the reported analyses. It is **not yet a verified clean-machine, end-to-end rerun** because raw/processed input matrices are not redistributed and an exact package lockfile has not yet been generated from a clean rerun. The `data/` manifest, checksum template, acquisition script, and `environment/` bootstrap make those remaining requirements explicit rather than hiding them.
 
-## Recommended citation
+##  citation
 
-Before a public release, create a tagged GitHub release, archive it with Zenodo to obtain a DOI, and add that DOI to `CITATION.cff`. Cite the public GEO studies and software tools separately as described in `docs/REFERENCES.md`.
 
 ## License
 

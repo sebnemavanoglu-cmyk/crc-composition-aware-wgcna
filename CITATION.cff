@@ -5,6 +5,10 @@ type: software
 authors:
   - family-names: "Avanoğlu"
     given-names: "Şebnem"
+  - family-names: "Kurt"
+    given-names: "Orhan Nedim"
+  - family-names: "Chachoua"
+    given-names: "Ilyas"
 version: "0.1.0"
 date-released: "2026-12-01"
 abstract: "Scripts and derived results for composition-aware analysis of fixed CRC WGCNA modules."

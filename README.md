@@ -67,11 +67,11 @@ This v0.1.0 release contains the archived source scripts and small, derived repo
 
 The initial tagged release is archived on Zenodo: [10.5281/zenodo.24729692](https://doi.org/10.5281/zenodo.24729692). If you use this repository, please cite that archived release:
 
-> Avanoğlu, Ş. (2026). *Composition-aware clinical interpretation of colorectal-cancer co-expression modules* (Version 0.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24729692
+> Avanoğlu, Ş., Kurt, O. N., & Chachoua, I. (2026). *Composition-aware clinical interpretation of colorectal-cancer co-expression modules* (Version 0.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24729692
 
 ```bibtex
 @software{avanoglu_2026_crc_wgcna,
-  author  = {Avanoğlu, Şebnem},
+  author  = {Avanoğlu, Şebnem and Kurt, Orhan Nedim and Chachoua, Ilyas},
   title   = {Composition-aware clinical interpretation of colorectal-cancer co-expression modules},
   year    = {2026},
   version = {0.1.0},

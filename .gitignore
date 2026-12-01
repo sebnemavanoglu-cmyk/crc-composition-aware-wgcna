@@ -1,0 +1,38 @@
+# Inputs and raw downloads: record accessions, do not commit local copies.
+data/raw/
+data/processed/
+data/reference/
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user
+*.h5
+*.h5ad
+*.loom
+*.mtx
+*.gz
+*.zip
+
+# Local environments, caches, logs and scratch space.
+renv/library/
+r_lib/
+tmp/
+logs/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+
+# Credentials and local configuration.
+.Renviron
+.env
+config/local_*.yml
+config/local_*.json
+
+# Do not accidentally upload Office auto-recovery files.
+~$*.docx
+~$*.pptx
+
+# Keep local package libraries out of version control; commit only renv.lock.
+renv/library/
+renv/staging/

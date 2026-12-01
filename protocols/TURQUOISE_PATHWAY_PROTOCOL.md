@@ -1,0 +1,7 @@
+# Exploratory turquoise biological-process enrichment and replication
+
+13 October 2026. Before inspecting enrichment: primary foreground is turquoise genes decreased in at least 17 of all 18 balanced cE01 patient pairs. Sensitivity foreground is decreased in all 18. Background is all uniquely mapped GO-annotated measured turquoise genes. This tests processes overrepresented among consistent decreases within the module, not genome-wide pathway activity.
+
+Use archived org.Hs.eg.db propagated GO biological-process membership; exact official symbols only, exclude ambiguous identifiers. Record GO term database metadata and hashes; different annotation vintages are a limitation. Test terms with 5–300 background members using one-sided hypergeometric tests and BH over all eligible terms, separately per foreground.
+
+Freeze primary q<0.05 terms before inspecting GSE132465. In its archived corrected/decontaminated epithelial pseudobulks, require 80% coverage of each nominated term's measured turquoise members. Calculate an unweighted average of gene-level tumor-minus-normal log1p CPM, averaging samples within patient and tissue. Test two-sided exact patient sign flips, pointwise t CIs, and BH across all nominated terms including ineligible slots. This is independent-cohort broad-epithelial corroboration, not replication within matched Stem/TA states or full-pathway activity. No term is rescued or selected by validation results. GO terms overlap and do not represent independent mechanisms. No causal requirements are inferred.

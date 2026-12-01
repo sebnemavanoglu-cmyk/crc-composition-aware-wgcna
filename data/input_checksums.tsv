@@ -1,0 +1,7 @@
+relative_path\tsha256\tsource\tstatus
+raw/GSE271719_family.soft.gz\tTO_BE_RECORDED_AFTER_DOWNLOAD\tGEO:GSE271719\tnot distributed
+raw/GSE39582_series_matrix.txt.gz\tTO_BE_RECORDED_AFTER_DOWNLOAD\tGEO:GSE39582\tnot distributed
+raw/GSE13294_series_matrix.txt.gz\tTO_BE_RECORDED_AFTER_DOWNLOAD\tGEO:GSE13294\tnot distributed
+raw/GSE4554_series_matrix.txt.gz\tTO_BE_RECORDED_AFTER_DOWNLOAD\tGEO:GSE4554\tnot distributed
+frozen_module_weights.csv\te9afda89b13e15fcf79dce1c050c03234a1cf22be2a1eed75a90b2ef422e3783\tGSE271719-derived archived analysis definition\tincluded
+processed/single_cell_reference\tARCHIVED_INPUT_REQUIRED\tGEO:GSE178341\tnot distributed

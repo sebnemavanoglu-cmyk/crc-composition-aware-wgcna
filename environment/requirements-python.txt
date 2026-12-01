@@ -1,0 +1,9 @@
+# Python package names used by the archived analysis scripts.
+# This is intentionally NOT a version-pinned lockfile.
+numpy
+pandas
+scipy
+h5py
+matplotlib
+openpyxl
+pypdf

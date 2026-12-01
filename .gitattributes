@@ -1,0 +1,7 @@
+# Preserve readable line endings across Windows, macOS, and Linux.
+* text=auto
+*.R text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.tsv text eol=lf
+*.csv text eol=lf

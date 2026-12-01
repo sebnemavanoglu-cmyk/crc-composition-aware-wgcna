@@ -1,0 +1,12 @@
+﻿module,n_input,n_unique,n_ambiguous,n_unmapped,n_sig_BP,n_sig_MF,n_sig_CC,strongest_BP,version
+1,914,838,0,76,8,0,6,lipid metabolic process,e114_eg62_p19_9dc92ac8
+2,801,744,0,57,140,14,44,cell cycle process,e114_eg62_p19_9dc92ac8
+3,552,508,0,44,156,15,23,anatomical structure morphogenesis,e114_eg62_p19_9dc92ac8
+4,534,453,0,81,27,5,38,cytoplasmic translation,e114_eg62_p19_9dc92ac8
+5,397,366,0,31,8,0,14,Golgi vesicle transport,e114_eg62_p19_9dc92ac8
+6,178,171,0,7,10,2,11,muscle contraction,e114_eg62_p19_9dc92ac8
+7,94,86,0,8,41,10,24,mitochondrial ATP synthesis coupled electron transport,e114_eg62_p19_9dc92ac8
+8,79,74,0,5,54,3,5,immune system process,e114_eg62_p19_9dc92ac8
+9,62,61,0,1,74,7,6,immune response,e114_eg62_p19_9dc92ac8
+10,41,37,0,4,24,13,2,regulation of transcription by RNA polymerase II,e114_eg62_p19_9dc92ac8
+11,33,23,0,10,0,0,0,,e114_eg62_p19_9dc92ac8

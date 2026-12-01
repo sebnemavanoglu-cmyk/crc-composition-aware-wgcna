@@ -1,0 +1,12 @@
+# R package names used by the archived analysis scripts.
+# This is intentionally NOT a version-pinned lockfile.
+WGCNA
+limma
+dtangle
+Matrix
+matrixStats
+survival
+ggplot2
+jsonlite
+openssl
+rhdf5

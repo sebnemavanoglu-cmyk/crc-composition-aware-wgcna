@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated abstract/manuscript and this archived release."
+title: "Composition-aware clinical interpretation of colorectal cancer co-expression modules"
+type: software
+authors:
+  - family-names: "Avanoğlu"
+    given-names: "Şebnem"
+version: "0.1.0"
+date-released: "2026-12-01"
+abstract: "Scripts and derived results for composition-aware analysis of fixed CRC WGCNA modules."
+license: "MIT"
+repository-code: "https://github.com/sebnemavanoglu-cmyk/crc-composition-aware-wgcna"
+keywords:
+  - colorectal cancer
+  - WGCNA
+  - cellular composition
+  - deconvolution
+  - transcriptomics

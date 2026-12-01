@@ -7,6 +7,7 @@
 - Added selected derived tables and a descriptive all-module Visium figure.
 - Added public-data access guidance, checksum template, and environment bootstrap guidance.
 - Added MIT licence and machine-readable citation metadata.
+- Archived tagged public release: https://doi.org/10.5281/zenodo.24729692.
 
 ## Planned before a public archival release
 

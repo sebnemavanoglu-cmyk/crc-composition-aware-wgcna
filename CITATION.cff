@@ -10,6 +10,9 @@ date-released: "2026-12-01"
 abstract: "Scripts and derived results for composition-aware analysis of fixed CRC WGCNA modules."
 license: "MIT"
 repository-code: "https://github.com/sebnemavanoglu-cmyk/crc-composition-aware-wgcna"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24729692"
 keywords:
   - colorectal cancer
   - WGCNA

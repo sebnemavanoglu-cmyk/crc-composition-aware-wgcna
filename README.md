@@ -63,8 +63,25 @@ scripts/       archived R/Python analysis and figure-generation scripts
 
 This v0.1.0 release contains the archived source scripts and small, derived reporting outputs needed to audit the reported analyses. It is **not yet a verified clean-machine, end-to-end rerun** because raw/processed input matrices are not redistributed and an exact package lockfile has not yet been generated from a clean rerun. The `data/` manifest, checksum template, acquisition script, and `environment/` bootstrap make those remaining requirements explicit rather than hiding them.
 
-##  citation
+## Citation
 
+The initial tagged release is archived on Zenodo: [10.5281/zenodo.24729692](https://doi.org/10.5281/zenodo.24729692). If you use this repository, please cite that archived release:
+
+> Avanoğlu, Ş. (2026). *Composition-aware clinical interpretation of colorectal-cancer co-expression modules* (Version 0.1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24729692
+
+```bibtex
+@software{avanoglu_2026_crc_wgcna,
+  author  = {Avanoğlu, Şebnem},
+  title   = {Composition-aware clinical interpretation of colorectal-cancer co-expression modules},
+  year    = {2026},
+  version = {0.1.0},
+  publisher = {Zenodo},
+  doi     = {10.5281/zenodo.24729692},
+  url     = {https://doi.org/10.5281/zenodo.24729692}
+}
+```
+
+The repository's `CITATION.cff` file powers GitHub's **Cite this repository** panel. Cite the underlying datasets and methods separately using `docs/REFERENCES.md`.
 
 ## License
 

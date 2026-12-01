@@ -46,7 +46,6 @@ This repository accompanies a retrospective colorectal-cancer (CRC) analysis of 
 
 See [REPRODUCIBILITY.md](REPRODUCIBILITY.md), `data/DATA_ACCESS.md`, `environment/`, and `scripts/` before running any code. Scripts were archived with their source analysis logic. Some require source matrices, platform annotations, frozen module definitions, and an R/Python environment that are not included here. Each protocol names the required inputs and the expected checks.
 
-Before changing repository visibility, complete the [public-release ethics and governance checklist](docs/PUBLIC_RELEASE_CHECKLIST.md).
 
 ### Repository layout
 
